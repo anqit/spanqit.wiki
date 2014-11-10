@@ -13,9 +13,9 @@ mvn install
 You will then be able to add the following dependency to your project(s) pom files:
 ```xml
 <dependency>
-	<groupId>pers.mprakash.rdf</groupId>
-	<artifactId>Spanqit</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<groupId>com.anqit.spanqit</groupId>
+	<artifactId>spanqit</artifactId>
+	<version>1.0</version>
 </dependency>
 ```
 >**Note:** This won't be necessary once Spanqit is actually in a maven repository.
