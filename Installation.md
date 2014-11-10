@@ -1,7 +1,7 @@
 ## Getting Spanqit
 Obtain Spanqit by cloning this repo:
 ```git
-git clone https://github.com/aprakas2/spanqit.git
+git clone https://github.com/anqit/spanqit.git
 ```
 For maven users, change into the newly created `spanqit` directory and run the maven install command:
 ```sh
