@@ -1,0 +1,10 @@
+Currently, two known SPARQL features have not yet been implemented in Spanqit:
+- [Property Paths](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#propertypaths)
+- [Values Block](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#inline-data)
+
+One major bug currently exists as well:
+- There are some issues with parenthesizing mathematical expressions. This is best illustrated in the Spanqit Examples project, Section 11.5.
+
+This segues nicely into the next section...
+
+[Contributing to Spanqit >](Contributing to Spanqit)

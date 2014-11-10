@@ -1,0 +1,12 @@
+### Contents
+* [Home](Home)
+* [Get Spanqit](Installation)
+* [Creating Queries](Queries)
+* [Creating Elements](Elements)
+* [Graph Patterns](Graph Patterns)
+* [Constraints](Constraints)
+* [RDF Model](The RDF Model)
+* [Examples](Examples)
+* [Known Limitations](Known Limitations)
+* [Contributing to Spanqit](Contributing to Spanqit)
+* [Contact](Contact)
