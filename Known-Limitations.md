@@ -6,7 +6,7 @@ Currently, the following SPARQL 1.1 features have not yet been implemented in Sp
 - `DESCRIBE`, `ASK`, and `UPDATE` Queries 
 
 One significant bug is currently known:
-- There are some issues with parenthesizing mathematical expressions. This is best illustrated in the Spanqit Examples project, Section 11.5.
+- There are some issues with parenthesizing mathematical expressions. This is best illustrated in the [Spanqit Examples project](https://github.com/anqit/spanqit-examples), Section 11.5.
 
 This segues nicely into the next section...
 
