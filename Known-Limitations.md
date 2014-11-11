@@ -1,4 +1,4 @@
-Currently, two known SPARQL features have not yet been implemented in Spanqit:
+Currently, the following SPARQL 1.1 features have not yet been implemented in Spanqit:
 - [Property Paths](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#propertypaths)
 - [Values Block](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#inline-data)
 - [RDF Collection Syntax](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#collections)
