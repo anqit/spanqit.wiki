@@ -43,4 +43,4 @@ Finally, `GraphPatterns#select()` creates an instance of a `SubSelect`, which re
 SubSelect subQuery = GraphPatterns.select();
 ```
 
-[Creating Query Constraints](Constraints)
+[Creating Query Constraints >](Constraints)
