@@ -13,7 +13,7 @@ TriplePattern triple = GraphPatterns.tp(book, dc.iri("author"), literal("J.R.R. 
 System.out.println(triple.getQueryString());
 // ==> ?book dc:author "J.R.R. Tolkien"
 ```
-Three methods in `GraphPatterns` to create `GraphPatternNotTriple` instances. `GraphPatterns#and()` creates a group graph pattern, consisting of the `GraphPattern` instances passed as parameters:
+Three methods in `GraphPatterns` exist to create `GraphPatternNotTriple` instances. `GraphPatterns#and()` creates a group graph pattern, consisting of the `GraphPattern` instances passed as parameters:
 ```java
 Variable mbox = Spanqit.var("mbox"), x = Spanqit.var("x");
 GraphPatternNotTriple groupPattern =
