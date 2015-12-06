@@ -21,7 +21,7 @@ GraphPatterns.and(x.has(foaf.iri("name"), name), x.has(foaf.iri("mbox"), mbox);
 System.out.println(groupPattern.getQueryString());
 // ==> { ?x foaf:mbox ?mbox . ?x foaf:name ?name }
 ```
-`GraphPatterns#union()` creates an alternative graph pattern, taking the intersection of the provided `GraphPattern` instances:
+`GraphPatterns#union()` creates an alternative graph pattern, taking the union of the provided `GraphPattern` instances:
 ```java
 Prefix dc10 = Spanqit.prefix("dc10", iri("http://purl.org/dc/elements/1.0/")),
 	dc11 = Spanqit.prefix("dc11", iri("http://purl.org/dc/elements/1.1/"));
