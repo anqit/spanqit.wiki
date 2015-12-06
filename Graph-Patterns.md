@@ -6,7 +6,7 @@ Spanqit uses three classes to represent the SPARQL graph patterns, all of which 
 
 Graph patterns are created by the more aptly named `GraphPatterns` class. Use `GraphPatterns#tp()` to create a `TriplePattern` instance:
 ```java
-Prefix dc = Spanqit.prefix("dc", iri("http://purl.org/dc/elements/1.1/");
+Prefix dc = Spanqit.prefix("dc", iri("http://purl.org/dc/elements/1.1/"));
 Variable book = Spanqit.var("book");
 
 TriplePattern triple = GraphPatterns.tp(book, dc.iri("author"), literal("J.R.R. Tolkien"));
