@@ -12,7 +12,7 @@ Expression<?> priceLimit = Expressions.lt(price, 100);
 System.out.println(priceLimit.getQueryString());
 // ==> ?price < 100
 ```
-For those places where a wrapper has not been created, the `ExpressionOperands` class provides methods to convert primitives to `ExpressionOperand`s:
+For those places where a wrapper has not (yet) been created, the `ExpressionOperands` class provides methods to convert primitives to `ExpressionOperand`s:
 ```java
 Variable price = Spanqit.var("price");
 ExpressionOperand discount = ExpressionOperands.numberOperand(0.9);
