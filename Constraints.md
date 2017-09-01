@@ -21,4 +21,4 @@ System.out.println(discountedPrice.getQueryString());
 // ==> ?price * 0.9
 ```
 
-[The RDF Model >](The RDF Model)
+[The RDF Model >](The-RDF-Model)
