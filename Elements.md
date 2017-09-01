@@ -11,4 +11,4 @@ System.out.println(foaf.getQueryString());
 ```
 >**Hint:** All query elements created by Spanqit implement the `QueryElement` interface, which provides the `getQueryString()` method. This can be used to get the String representing the SPARQL syntax of any element.
 
-[Create Graph Patterns >](Graph Patterns)
+[Create Graph Patterns >](Graph-Patterns)
