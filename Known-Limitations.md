@@ -7,4 +7,4 @@ Currently, the following SPARQL 1.1 features have not yet been implemented in Sp
 
 This segues nicely into the next section...
 
-[Contributing to Spanqit >](Contributing to Spanqit)
+[Contributing to Spanqit >](Contributing-to-Spanqit)
