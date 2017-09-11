@@ -12,7 +12,7 @@ Expression<?> priceLimit = Expressions.lt(price, 100);
 System.out.println(priceLimit.getQueryString());
 // ==> ?price < 100
 ```
-For those places where a wrapper has not (yet) been created, `RdfLiteral`s can be used instead. The `RdfLiteral` interface provides a static `of()` method:
+For those places where a wrapper has not (yet) been created, `RdfLiteral`s can be used instead. The `RdfLiteral` interface provides a static `of()` method to create `StringLiteral`, `NumericLiteral`, and `BooleanLiteral` instances:
 ```java
 Variable price = Spanqit.var("price");
 ExpressionOperand discount = RdfLiteral.of(0.9);
