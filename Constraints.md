@@ -5,20 +5,20 @@ Expression<?> regexExpression = Expressions.regex(name, "Smith");
 System.out.println(regexExpression.getQueryString());
 // ==> REGEX( ?name, "Smith" )
 ```
-`Expression`s take `ExpressionOperand` instances as arguments. `ExpressionOperand` is implemented by the types you would expect (`Variable`, the RDF model interface `Value`, and `Expression` itself). Where possible, `Expressions` has included wrappers to take appropriate Java primitives as parameters as well:
+`Expression`s take `ExpressionOperand` instances as arguments. `ExpressionOperand` is implemented by the types you would expect (`Variable`, the RDF model interface `RdfValue`, and `Expression` itself). Where possible, `Expressions` has included wrappers to take appropriate Java primitives as parameters as well:
 ```java
 Variable price = Spanqit.var("price");
 Expression<?> priceLimit = Expressions.lt(price, 100);
 System.out.println(priceLimit.getQueryString());
 // ==> ?price < 100
 ```
-For those places where a wrapper has not (yet) been created, the `ExpressionOperands` class provides methods to convert primitives to `ExpressionOperand`s:
+For those places where a wrapper has not (yet) been created, `RdfLiteral`s can be used instead. The `RdfLiteral` interface provides a static `of()` method:
 ```java
 Variable price = Spanqit.var("price");
-ExpressionOperand discount = ExpressionOperands.numberOperand(0.9);
+ExpressionOperand discount = RdfLiteral.of(0.9);
 Expression<?> discountedPrice = Expressions.multiply(price, discount);
 System.out.println(discountedPrice.getQueryString());
-// ==> ?price * 0.9
+// ==> ( ?price * 0.9 )
 ```
 
 [The RDF Model >](The-RDF-Model)
