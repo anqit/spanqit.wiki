@@ -9,9 +9,20 @@ Graph patterns are created by the more aptly named `GraphPatterns` class. Use `G
 Prefix dc = Spanqit.prefix("dc", iri("http://purl.org/dc/elements/1.1/"));
 Variable book = Spanqit.var("book");
 
-TriplePattern triple = GraphPatterns.tp(book, dc.iri("author"), literal("J.R.R. Tolkien"));
+TriplePattern triple = GraphPatterns.tp(book, dc.iri("author"), RdfLiteral.of("J.R.R. Tolkien"));
 System.out.println(triple.getQueryString());
 // ==> ?book dc:author "J.R.R. Tolkien"
+```
+A `TriplePattern` instance can also be created from the `has()` and `isA()` shortcut methods of `RdfSubject`, and be expanded to contain multiple triples with the same subject via predicate-object lists and object lists:
+```java
+Prefix foaf = Spanqit.prefix("foaf", iri("http://xmlns.com/foaf/0.1/"));
+Variable x = Spanqit.var("x"), name = Spanqit.var("name");
+
+TriplePattern triple = x.has(foaf.iri("nick"), RdfLiteral.of("Alice"), RdfLiteral.of("Alice_"))
+    .andHas(foaf.iri("name"), name);
+System.out.println(triple.getQueryString());
+// ===> ?x foaf:nick "Alice_", "Alice" ;
+//	   foaf:name ?name .
 ```
 Three methods in `GraphPatterns` exist to create `GraphPatternNotTriple` instances. `GraphPatterns#and()` creates a group graph pattern, consisting of the `GraphPattern` instances passed as parameters:
 ```java
