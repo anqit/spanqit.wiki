@@ -9,7 +9,7 @@ Prefix foaf = Spanqit.prefix("foaf", iri("http://xmlns.com/foaf/0.1/"));
 System.out.println(foaf.getQueryString());
 // ==> PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 ```
-Other factory classes include the `Queries` class mentioned in the previous section, as well as the `Expressions`, `GraphPatterns`, and `Rdf` classes.
+Other factory classes include the `Queries` class mentioned in the previous section, as well as the `Expressions`, `GraphPatterns`, and [Rdf](src/main/java/com/anqit/spanqit/rdf/Rdf.java) classes.
 
 >**Hint:** All query elements created by Spanqit implement the `QueryElement` interface, which provides the `getQueryString()` method. This can be used to get the String representing the SPARQL syntax of any element.
 
