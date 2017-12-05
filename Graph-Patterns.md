@@ -9,7 +9,7 @@ Graph patterns are created by the more aptly named `GraphPatterns` class. Use `G
 Prefix dc = Spanqit.prefix("dc", iri("http://purl.org/dc/elements/1.1/"));
 Variable book = Spanqit.var("book");
 
-TriplePattern triple = GraphPatterns.tp(book, dc.iri("author"), RdfLiteral.of("J.R.R. Tolkien"));
+TriplePattern triple = GraphPatterns.tp(book, dc.iri("author"), Rdf.literalOf("J.R.R. Tolkien"));
 System.out.println(triple.getQueryString());
 // ==> ?book dc:author "J.R.R. Tolkien"
 ```
@@ -18,7 +18,7 @@ A `TriplePattern` instance can also be created from the `has()` and `isA()` shor
 Prefix foaf = Spanqit.prefix("foaf", iri("http://xmlns.com/foaf/0.1/"));
 Variable x = Spanqit.var("x"), name = Spanqit.var("name");
 
-TriplePattern triple = x.has(foaf.iri("nick"), RdfLiteral.of("Alice"), RdfLiteral.of("Alice_"))
+TriplePattern triple = x.has(foaf.iri("nick"), Rdf.literalOf("Alice"), Rdf.literalOf("Alice_"))
     .andHas(foaf.iri("name"), name);
 System.out.println(triple.getQueryString());
 // ===> ?x foaf:nick "Alice_", "Alice" ;
