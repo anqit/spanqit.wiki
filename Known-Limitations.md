@@ -3,7 +3,7 @@ Currently, the following SPARQL 1.1 features have not yet been implemented in Sp
 - [Values Block](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#inline-data)
 - [RDF Collection Syntax](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#collections)
 - [BIND](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#bind)
-- `DESCRIBE`, `ASK`, and `UPDATE` Queries 
+- `DESCRIBE` and `ASK` Queries 
 
 This segues nicely into the next section...
 
