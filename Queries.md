@@ -1,5 +1,5 @@
 ### Queries
-Spanqit currently supports `SELECT` and `CONSTRUCT` queries. The `Queries` class provides static methods to instantiate `SelectQuery` and `ConstructQuery` objects:
+Spanqit supports all of the query types described by the [SPARQL 1.1 Query Spec](https://www.w3.org/TR/2013/REC-sparql11-query-20130321/) as well as the [SPARQL 1.1 Update Spec](https://www.w3.org/TR/sparql11-update/). The `Queries` class provides static methods to instantiate the various query objects. For example:
 ```java
 SelectQuery select = Queries.SELECT();
 ConstructQuery construct = Queries.CONSTRUCT();
