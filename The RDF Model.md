@@ -1,3 +1,0 @@
-Spanqit provides a collection of interfaces to model RDF objects in the `com.anqit.spanqit.rdf` package. Instances of these interfaces can be used when needed and as expected while creating SPARQL queries. Together with appropriate adapters, this allows using Spanqit with your favorite RDF library without having to recreate RDF objects for use with Spanqit. A crude example of an adapter class for OpenRDF's Sesame RDF library can be found [here](https://github.com/anqit/OpenRdfSpanqitAdapter).
-
-[Examples >](Examples)

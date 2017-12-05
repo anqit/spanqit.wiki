@@ -1,0 +1,3 @@
+Spanqit provides a collection of interfaces to model RDF objects in the `com.anqit.spanqit.rdf` package. Instances of these interfaces can be used when needed and as expected while creating SPARQL queries. The `Rdf` class contains static factory methods to create RDF objects for use with Spanqit.
+
+[Examples >](Examples)
